@@ -28,7 +28,7 @@ body {
 }
 
 .title-brand::after {
-  content: "Hotspot";
+  content: "Hotspot ";
   color: #3d8330;
 }
 
